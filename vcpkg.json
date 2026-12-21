@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "fpvcore",
+  "version-semver": "0.1.0",
+  "description": "Game-independent core of the libfpv FPV drone plugins.",
+  "supports": "windows & x64",
+  "dependencies": [
+    "simpleini"
+  ],
+  "builtin-baseline": "e08b7bd89ae162f8579df2f8d39a1ae94107c8fd"
+}

@@ -1,0 +1,6 @@
+build/
+.ai/
+out/
+vcpkg_installed/
+CMakeUserPresets.json
+.vs/

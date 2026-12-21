@@ -1,0 +1,3 @@
+[submodule "extern/libfpv"]
+	path = extern/libfpv
+	url = https://github.com/hammerill/libfpv
